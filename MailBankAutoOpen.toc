@@ -1,0 +1,7 @@
+## Interface: 11506,20505
+## Title: MailBankAutoOpen
+## Notes: Automatically opens the MailBank window when the mailbox is opened.
+## Version: 1.0
+## Dependencies: MailBank
+
+MailBankAutoOpen.lua
